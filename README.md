@@ -1,6 +1,6 @@
 # Portfolio 2025
 
-A high-performance personal portfolio built with **Next.js 14**, **TypeScript**, and **Tailwind CSS**. This project serves as a showcase of modern frontend development practices, focusing on performance, accessibility, and clean architectural patterns.
+A high-performance personal portfolio built with **Next.js 16**, **TypeScript**, and **Tailwind CSS**. This project serves as a showcase of modern frontend development practices, focusing on performance, accessibility, and clean architectural patterns.
 
 ## 🚀 technical Overview
 
